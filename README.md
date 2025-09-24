@@ -15,11 +15,6 @@ Primeira versão pública dos **Test Cases** criados durante o Bootcamp de QA.
 - Expected Results escritos de forma clara, replicando práticas de QA.  
 - Priorização definida (High / Medium / Low).
 
-### 🛠 Próximos Passos
-- Expandir Instructor Search com mais cenários (parcial, sinónimos).  
-- Criar casos para filtros combinados (Categoria + Idioma + Nível).  
-- Evoluir para **scripts automatizados** (Selenium / Playwright).  
-
 ---
 
 **Software Test Bootcamp – Release v1.0** 🎉  
